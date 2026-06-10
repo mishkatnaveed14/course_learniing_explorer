@@ -1,0 +1,92 @@
+body {
+    background:
+        linear-gradient(180deg,
+            #f8fafc 0%,
+            #eef2ff 100%);
+}
+
+.navbar {
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .05);
+}
+
+.dashboard-title {
+    background: linear-gradient(90deg, #183e92, #7c3aed);
+    background-clip: text;
+    color: transparent;
+}
+
+#input {
+    height: 52px;
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .08);
+}
+
+#input:focus {
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, .15);
+}
+
+.btn-outline-dark {
+    border-radius: 15px;
+    padding: 0 25px;
+}
+
+.card {
+    border-top: 5px solid #2563eb !important;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .15) !important;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card img {
+    transition: .4s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.form-control {
+    border-radius: 12px;
+}
+
+.btn-primary {
+    border-radius: 12px;
+    height: 60px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .1);
+}
+
+
+
+.rating-badge{
+    position:absolute;
+    top:12px;
+    right:12px;
+    background:white;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+}
